@@ -1,0 +1,17 @@
+{
+  "label": "dora_v0_ast",
+  "model": "/mnt/diskone/dpo/train_llm/out/dora_v0_ast_real_reward/dora_merged",
+  "n": 51,
+  "n_real": 6,
+  "n_proxy": 45,
+  "n_all_passed": 3,
+  "CompRate": 0.058823529411764705,
+  "n_compile_err": 0,
+  "CompileErrRate": 0.0,
+  "mean_reward": 0.11747068564317757,
+  "median_reward": 0.0,
+  "mean_real_reward": 0.9985008279670093,
+  "mean_proxy_reward": 0.0,
+  "elapsed_s": 713.8844747543335,
+  "s_per_row": 13.997734799104578
+}

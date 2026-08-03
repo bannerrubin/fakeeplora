@@ -1,0 +1,12 @@
+{
+  "label": "base_bon8_t01",
+  "model": "/home/rubin/.cache/huggingface/hub/models--Qwen--Qwen2.5-Coder-7B-Instruct/snapshots/c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "T": 0.1,
+  "N": 8,
+  "n_rows": 51,
+  "n_pass": 17,
+  "pass_at_1": 0.3333333333333333,
+  "n_d4j": 25,
+  "n_proxy": 26,
+  "n_fail": 0
+}

@@ -1,0 +1,16 @@
+{
+  "label": "ppo_smoketest",
+  "model": "/mnt/diskone/dpo/train_llm/out/ppo_qwen7b_ast_real_reward/ppo_defects4j_qwen7b_merged",
+  "n": 2,
+  "n_rows": 3,
+  "pass_at_k": {
+    "1": {
+      "n_pass": 0,
+      "rate": 0.0
+    },
+    "2": {
+      "n_pass": 0,
+      "rate": 0.0
+    }
+  }
+}

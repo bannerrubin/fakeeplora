@@ -1,0 +1,11 @@
+{
+  "label": "base_strong_repair",
+  "model": "out/eval_real_full/base_strong_v2.jsonl",
+  "n_rows": 51,
+  "n_pass": 22,
+  "pass_at_1": 0.43137254901960786,
+  "n_d4j": 25,
+  "n_proxy": 26,
+  "n_fail": 0,
+  "recovered_by_repair": 2
+}

@@ -1,0 +1,17 @@
+{
+  "label": "base_ast",
+  "model": "/home/rubin/.cache/huggingface/hub/models--Qwen--Qwen2.5-Coder-7B-Instruct/snapshots/c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "n": 51,
+  "n_real": 29,
+  "n_proxy": 22,
+  "n_all_passed": 17,
+  "CompRate": 0.3333333333333333,
+  "n_compile_err": 2,
+  "CompileErrRate": 0.0392156862745098,
+  "mean_reward": 0.7638863545449391,
+  "median_reward": 0.9923664122137404,
+  "mean_real_reward": 0.909578405121687,
+  "mean_proxy_reward": 0.5718377424210441,
+  "elapsed_s": 614.3243980407715,
+  "s_per_row": 12.04557643217199
+}

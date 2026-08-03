@@ -1,0 +1,52 @@
+name: smoke-imports
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Install core deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch transformers numpy
+      - name: Verify every trainer script imports
+        run: |
+          PYTHONPATH=. python -c "
+          import sys
+          sys.path.insert(0, '.')
+          sys.path.insert(0, 'trainer')
+          scripts = [
+              'fa_keeplora_modules', 'train_fa_keeplora', 'merge_fa_keeplora',
+              'compute_svd_init_v4', 'eval_strong_prompt', 'format_aware_reeval',
+              'eval_repair_focused', 'plain_sft_qwen7b', 'sft_keeplora_qwen7b',
+              'ppo_keeplora_qwen7b', 'ppo_v8_qwen7b', 'dora_sft_qwen7b',
+              'dpo_qwen7b', 'rft_sft_qwen7b', 'keeplora_modules',
+              'merge_lora_qwen7b', 'eval_qwen7b_defects4j',
+              'add_d4j_id_header', 'reward_defects4j',
+              'defects4j_reward', 'defects4j_runner',
+          ]
+          for f in scripts:
+              __import__(f)
+              print(f'  OK  {f}')
+          print(f'\\nall {len(scripts)} scripts importable')
+          "
+      - name: Verify data files exist
+        run: |
+          for f in data/raw/defects4j_test_3tuple.jsonl \
+                   data/raw/dpo_defects4j_full_eval_ast.jsonl \
+                   data/raw/dpo_defects4j_full_train_ast.jsonl; do
+              test -f "$f" || (echo "MISSING: $f" && exit 1)
+              wc -l "$f"
+          done
+        shell: bash

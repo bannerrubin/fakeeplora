@@ -1,0 +1,17 @@
+{
+  "label": "plain_sft_ast",
+  "model": "/mnt/diskone/dpo/train_llm/out/plain_sft_v0_ast_real_reward/plain_sft_merged",
+  "n": 51,
+  "n_real": 7,
+  "n_proxy": 44,
+  "n_all_passed": 3,
+  "CompRate": 0.058823529411764705,
+  "n_compile_err": 0,
+  "CompileErrRate": 0.0,
+  "mean_reward": 0.1370039742437889,
+  "median_reward": 0.0,
+  "mean_real_reward": 0.9981718123476049,
+  "mean_proxy_reward": 0.0,
+  "elapsed_s": 652.2049667835236,
+  "s_per_row": 12.788332682029873
+}

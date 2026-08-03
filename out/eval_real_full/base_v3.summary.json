@@ -1,0 +1,12 @@
+{
+  "label": "base_v3",
+  "model": "out/eval_real_full/base_ast.jsonl",
+  "n_rows": 51,
+  "n_pass": 18,
+  "pass_at_1": 0.35294117647058826,
+  "n_d4j": 26,
+  "n_proxy": 25,
+  "n_fail": 0,
+  "v3_picked": 9,
+  "recovered_by_v3": 0
+}

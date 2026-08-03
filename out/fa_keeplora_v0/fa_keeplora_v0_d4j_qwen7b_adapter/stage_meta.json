@@ -1,0 +1,14 @@
+{
+  "stage": "fa_keeplora_v0_d4j_qwen7b",
+  "base_model": "/home/rubin/.cache/huggingface/hub/models--Qwen--Qwen2.5-Coder-7B-Instruct/snapshots/c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "method": "FA-KeepLoRA \u2014 Format Adapter (free) r=16 \u03b1=32 + Logic Adapter (KeepLoRA-constrained) r=32 \u03b1=16, trained by CE on gold tokens for 1 epoch(s)"
+}

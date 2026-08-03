@@ -1,0 +1,17 @@
+{
+  "label": "ppo_keeplora_ast",
+  "model": "/mnt/diskone/dpo/train_llm/out/ppo_qwen7b_keeplora_ast_real_reward/ppo_keeplora_defects4j_qwen7b_merged",
+  "n": 51,
+  "n_real": 13,
+  "n_proxy": 38,
+  "n_all_passed": 7,
+  "CompRate": 0.13725490196078433,
+  "n_compile_err": 0,
+  "CompileErrRate": 0.0,
+  "mean_reward": 0.25454453921525305,
+  "median_reward": 0.0,
+  "mean_real_reward": 0.998597807690608,
+  "mean_proxy_reward": 0.0,
+  "elapsed_s": 566.7928338050842,
+  "s_per_row": 11.113584976570278
+}

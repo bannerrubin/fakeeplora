@@ -1,0 +1,17 @@
+{
+  "label": "ppo_full",
+  "model": "out/ppo_qwen7b_full_real_reward/ppo_defects4j_qwen7b_merged",
+  "n": 51,
+  "n_real": 25,
+  "n_proxy": 26,
+  "n_all_passed": 13,
+  "CompRate": 0.2549019607843137,
+  "n_compile_err": 2,
+  "CompileErrRate": 0.0392156862745098,
+  "mean_reward": 0.7281353189096134,
+  "median_reward": 0.8,
+  "mean_real_reward": 0.9186489502023341,
+  "mean_proxy_reward": 0.544949134974305,
+  "elapsed_s": 569.7760846614838,
+  "s_per_row": 11.172080091401643
+}

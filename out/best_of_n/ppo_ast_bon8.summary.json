@@ -1,0 +1,24 @@
+{
+  "label": "ppo_ast_bon8",
+  "model": "/mnt/diskone/dpo/train_llm/out/ppo_qwen7b_ast_real_reward/ppo_defects4j_qwen7b_merged",
+  "n": 8,
+  "n_rows": 51,
+  "pass_at_k": {
+    "1": {
+      "n_pass": 10,
+      "rate": 0.19607843137254902
+    },
+    "2": {
+      "n_pass": 12,
+      "rate": 0.23529411764705882
+    },
+    "4": {
+      "n_pass": 12,
+      "rate": 0.23529411764705882
+    },
+    "8": {
+      "n_pass": 13,
+      "rate": 0.2549019607843137
+    }
+  }
+}

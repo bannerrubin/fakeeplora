@@ -1,0 +1,23 @@
+# FA-KeepLoRA — Python dependencies
+# Tested with Python 3.10 + PyTorch 2.1 + CUDA 12.x on NVIDIA L20 (46 GB)
+
+# Core ML stack
+torch>=2.1
+transformers>=4.40
+peft>=0.10
+bitsandbytes>=0.43
+accelerate>=0.29
+numpy>=1.24
+tqdm>=4.66
+sentencepiece>=0.2
+
+# Java integration (for D4J reward + JavaParser)
+# Note: install JPMML-formatted jar via the JavaParser release JAR
+# (bundled in core/lib/javaparser-core-3.26.4.jar)
+
+# Markdown -> Word (optional, for paper submission)
+matplotlib>=3.7          # for the architecture diagram
+python-docx>=1.1          # for the Word output
+
+# Optional: testing
+pytest>=7.0

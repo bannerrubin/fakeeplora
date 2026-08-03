@@ -1,0 +1,17 @@
+{
+  "label": "ppo_ast",
+  "model": "out/ppo_qwen7b_ast_real_reward/ppo_defects4j_qwen7b_merged",
+  "n": 51,
+  "n_real": 25,
+  "n_proxy": 26,
+  "n_all_passed": 15,
+  "CompRate": 0.29411764705882354,
+  "n_compile_err": 2,
+  "CompileErrRate": 0.0392156862745098,
+  "mean_reward": 0.7282865737698426,
+  "median_reward": 0.8,
+  "mean_real_reward": 0.9188172580633797,
+  "mean_proxy_reward": 0.5450839927183648,
+  "elapsed_s": 562.2900626659393,
+  "s_per_row": 11.025295346390967
+}

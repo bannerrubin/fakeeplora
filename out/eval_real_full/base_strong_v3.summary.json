@@ -1,0 +1,12 @@
+{
+  "label": "base_strong_v3",
+  "model": "out/eval_real_full/base_strong.jsonl",
+  "n_rows": 51,
+  "n_pass": 20,
+  "pass_at_1": 0.39215686274509803,
+  "n_d4j": 24,
+  "n_proxy": 27,
+  "n_fail": 0,
+  "v3_picked": 51,
+  "recovered_by_v3": 20
+}

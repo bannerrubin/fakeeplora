@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Format-Aware KeepLoRA: Decoupling Format Compliance from Task Adaptation in Low-Rank Code LLMs"
+type: article
+version: 1.0.0
+date-released: 2026-08-03
+keywords:
+  - parameter-efficient fine-tuning
+  - LoRA
+  - KeepLoRA
+  - code generation
+  - program repair
+  - Defects4J
+  - Code large language models
+url: "https://github.com/anon/fakeeplora"
+repository-code: "https://github.com/anon/fakeeplora"
+license: MIT
+authors:
+  - name: "FA-KeepLoRA Authors (anonymous for review)"
+references:
+  - type: article
+    title: "Format-Aware KeepLoRA: Decoupling Format Compliance from Task Adaptation in Low-Rank Code LLMs"
+    authors:
+      - family-names: "Anonymous"
+    year: 2026
+    journal: "Under review"
+    notes: "Code & data: https://github.com/anon/fakeeplora"

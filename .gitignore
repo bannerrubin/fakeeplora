@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual envs
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS / temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# ============================================================
+# FA-KeepLoRA specific — model checkpoints (15+ GB each)
+# ============================================================
+# DO NOT COMMIT these (use Git LFS or external hosting if sharing)
+**/fa_v*_merged/
+**/fa_v*_merged/**/model*.safetensors
+**/model_*.safetensors
+**/model*.bin
+**/checkpoint-*/
+**/adapter_*/
+
+# Per-experiment large outputs (>= 1 GB)
+out/fa_keeplora_v*/fa_*.pt
+out/fa_keeplora_v*/**/*.pt
+out/fa_keeplora_v*/svd_init.pt
+out/fa_keeplora_v*/*/*/model*.safetensors
+out/fa_*.pt
+
+# Log files
+*.log
+*.out
+/tmp/
+
+# Allow the small per-experiment final eval (just text JSONL)
+!out/eval_real_full/*.jsonl
+!out/eval_real_full/*.summary.json
+!out/eval_real_full/*.metrics.json

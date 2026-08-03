@@ -1,0 +1,17 @@
+{
+  "label": "rft_sft_v0_ast",
+  "model": "/mnt/diskone/dpo/train_llm/out/rft_sft_v0_ast_real_reward/rft_sft_merged",
+  "n": 51,
+  "n_real": 13,
+  "n_proxy": 38,
+  "n_all_passed": 6,
+  "CompRate": 0.11764705882352941,
+  "n_compile_err": 0,
+  "CompileErrRate": 0.0,
+  "mean_reward": 0.25451615699318875,
+  "median_reward": 0.0,
+  "mean_real_reward": 0.9984864620502021,
+  "mean_proxy_reward": 0.0,
+  "elapsed_s": 636.4122154712677,
+  "s_per_row": 12.478670891593485
+}

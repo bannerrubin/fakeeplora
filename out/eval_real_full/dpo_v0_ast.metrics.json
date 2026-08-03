@@ -1,0 +1,17 @@
+{
+  "label": "dpo_v0_ast",
+  "model": "/mnt/diskone/dpo/train_llm/out/dpo_v0_ast_real_reward/dpo_merged",
+  "n": 51,
+  "n_real": 13,
+  "n_proxy": 38,
+  "n_all_passed": 7,
+  "CompRate": 0.13725490196078433,
+  "n_compile_err": 0,
+  "CompileErrRate": 0.0,
+  "mean_reward": 0.2546119664612546,
+  "median_reward": 0.0,
+  "mean_real_reward": 0.9988623299633834,
+  "mean_proxy_reward": 0.0,
+  "elapsed_s": 591.9053959846497,
+  "s_per_row": 11.605988156561757
+}

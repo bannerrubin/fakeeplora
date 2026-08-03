@@ -1,0 +1,17 @@
+{
+  "label": "sft_v9_ast",
+  "model": "/mnt/diskone/dpo/train_llm/out/sft_keeplora_v9_ast_real_reward/sft_v9_keeplora_d4j_qwen7b_merged",
+  "n": 51,
+  "n_real": 9,
+  "n_proxy": 42,
+  "n_all_passed": 5,
+  "CompRate": 0.09803921568627451,
+  "n_compile_err": 0,
+  "CompileErrRate": 0.0,
+  "mean_reward": 0.1762196605182987,
+  "median_reward": 0.0,
+  "mean_real_reward": 0.9985780762703594,
+  "mean_proxy_reward": 0.0,
+  "elapsed_s": 780.6091010570526,
+  "s_per_row": 15.306060805040246
+}

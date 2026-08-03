@@ -1,0 +1,11 @@
+{
+  "label": "v8_keep_strong_v2_v2",
+  "model": "out/eval_real_full/v8_keep_strong.jsonl",
+  "n_rows": 51,
+  "n_pass": 19,
+  "pass_at_1": 0.37254901960784315,
+  "n_d4j": 23,
+  "n_proxy": 28,
+  "n_fail": 0,
+  "recovered_by_v2": 19
+}

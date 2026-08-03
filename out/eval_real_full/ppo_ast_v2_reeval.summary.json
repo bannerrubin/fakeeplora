@@ -1,0 +1,11 @@
+{
+  "label": "ppo_ast_v2_v2",
+  "model": "out/eval_real_full/ppo_ast.jsonl",
+  "n_rows": 51,
+  "n_pass": 16,
+  "pass_at_1": 0.3137254901960784,
+  "n_d4j": 25,
+  "n_proxy": 26,
+  "n_fail": 0,
+  "recovered_by_v2": 0
+}

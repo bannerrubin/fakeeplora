@@ -1,0 +1,19 @@
+{
+  "stage": "fa_keeplora_v0_d4j_qwen7b",
+  "base_model": "/home/rubin/.cache/huggingface/hub/models--Qwen--Qwen2.5-Coder-7B-Instruct/snapshots/c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "r_format": 16,
+  "alpha_format": 32,
+  "r_logic": 32,
+  "alpha_logic": 16,
+  "dropout": 0.05,
+  "method": "FA-KeepLoRA: Free Format Adapter r=16 + KeepLoRA-constrained Logic Adapter r=32"
+}
